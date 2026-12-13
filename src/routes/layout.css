@@ -1,2 +1,9 @@
 @import 'tailwindcss';
+@import '@fortawesome/fontawesome-free/css/all.min.css';
 @plugin '@tailwindcss/typography';
+
+@theme {
+  --color-primary: oklch(0.7 0.1875 26.47);
+  --color-secondary: oklch(0.2706 0.0839 26.47);
+  --color-tooltip: oklch(0.9 0.1 26.47);
+}
