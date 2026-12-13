@@ -1,5 +1,4 @@
 <script>
-	import { intersection } from 'd3';
 	import { scaleLinear, scaleTime } from 'd3-scale';
 
 	let { trends = [], appeals = [] } = $props();
@@ -46,13 +45,13 @@
 			</marker>
 		</defs>
 
-		<foreignObject x={margin.left + 175} y={yScale(0) + margin.bottom - 40} width={200} height={50}>
+		<foreignObject x={width/2-100} y={yScale(0) + margin.bottom - 40} width={200} height={50}>
 			<div>
 				<p class="text-s fill-secondary text-center font-bold">Trends</p>
 			</div>
 		</foreignObject>
 
-		<foreignObject x={margin.left - 25} y={yScale(appeals.length - 1) - 20} width={200} height={50}>
+		<foreignObject x={margin.left - 25} y={yScale(appeals.length - 1) - 20.5} width={200} height={50}>
 			<div>
 				<p class="text-s fill-secondary text-left font-bold">Appeals</p>
 			</div>
