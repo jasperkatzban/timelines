@@ -10,6 +10,7 @@
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",
+		"deploy": "gh-pages -d build",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
 		"lint": "prettier --check . && eslint .",
@@ -58,6 +59,7 @@
 	},
 	"dependencies": {
 		"@fortawesome/fontawesome-free": "^7.3.1",
-		"d3": "^7.9.2"
+		"d3": "^7.9.2",
+		"gh-pages": "^6.3.0"
 	}
 }
