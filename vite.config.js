@@ -1,4 +1,3 @@
-import { svelteDevtools } from '@sveltejs/vite-devtools-svelte';
 import { link_check } from '@mdsvex/plugin-link-check';
 import { page_data } from '@mdsvex/plugin-page-data';
 import { citations } from '@mdsvex/plugin-citations';
@@ -22,7 +21,6 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
 	plugins: [
-		svelteDevtools(),
 		mdsvex({
 			heading_ids: true,
 			unwrap_images: true,
@@ -51,8 +49,12 @@ export default defineConfig({
 				runes: ({ filename }) =>
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
-			adapter: adapter()
+			adapter: adapter({
+				fallback: '404.html'
+			}),
+			paths: {
+				base: process.argv.includes('dev') ? '' : process.env.BASE_PATH
+			},
 		})
-	],
-	devtools: { apply: 'serve', clientAuth: true }
+	]
 });
