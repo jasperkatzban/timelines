@@ -1,0 +1,1 @@
+import{D as e,O as t,P as n,R as r,_ as i,h as a,k as o,y as s,z as c}from"../chunks/tAx_LdPY.js";import{t as l}from"../chunks/CFm3xm3j.js";var u=s(`<h1> </h1> <p> </p>`,1);function d(s,d){c(d,!0);var f=u(),p=e(f),m=t(p,!0),h=o(p,2),g=t(h,!0);n(()=>{a(m,l.status),a(g,l.error?.message)}),i(s,f),r()}export{d as component};
